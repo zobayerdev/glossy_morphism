@@ -1,0 +1,18 @@
+name: glossy_morphism
+description: A Flutter package that provides a glass (frosted) effect UI container. You can use it your apps.
+version: 1.0.2
+homepage: https://github.com/zobayerdev/glassmorphism_flutter_package
+
+environment:
+  sdk: ">=2.17.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
